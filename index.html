@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutoriel - Bibliothèque Universitaire</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://maxst.icons8.com/vue-static/landings/line-awesome/line-awesome/1.3.0/css/line-awesome.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>Les Tutos de NICO</h1>
+            <div id="menu-toggle"><i class="las la-bars"></i></div>
+            <ul id="menu">
+                <li><a href="#intro">Accueil</a></li>
+                <li><a href="#guide">Guide d'utilisation</a></li>
+                <li><a href="#video">Vidéo</a></li>
+            </ul>
+        </nav>
+        <div class="submenu">
+            <div class="accessibility-tools">
+                <div class="accessibility-item" id="dark-mode-toggle">
+                    <i class="las la-moon"></i>
+                    <span class="remove">Mode sombre</span>
+                </div>
+                <div class="separator">|</div>
+                
+                <div class="accessibility-item font-size-control">
+                    <span class="font-size-btn" data-size="1">A-</span>
+                    <span class="font-size-btn" data-size="2">A</span>
+                    <span class="font-size-btn" data-size="3">A+</span>
+                </div>
+                <div class="separator">|</div>
+                
+                <div class="accessibility-item" id="dyslexia-mode">
+                    <i class="las la-book-open"></i>
+                    <span>Dyslexie</span>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <main>
+        <section id="intro" style="border: none;">
+            <h1 class="h1">Comment annoter un livre ou une revue sur l'ENI ?</h1>
+            <p>Martin Vidal & Nicolas Desban | 1/03/2025 | 9min de lecture</p>
+        </section>
+        
+        <section id="sommaire">
+            <h2>Sommaire</h2>
+            <ol>
+                <li><a href="#connexion">Accéder à la BU</a></li>
+                <li><a href="#recherche">Rechercher un livre ou une revue</a></li>
+                <li><a href="#annotation">Annoter un livre ou une revue</a></li>
+                <li><a href="#consultation">Consulter ses annotations</a></li>
+                <li><a href="#video">Annoter un livre : le tout en vidéo</a></li>
+            </ol>
+        </section>
+        
+        <section id="connexion">
+            <h2>Accéder à la BU</h2>
+            <img src="images/home-page-bu.png" alt="Page d'accueil BU">
+
+            <p>La première étape de ce tutoriel consiste à se rendre à l'adresse suivante : </p>
+            <a href="https://www.univ-reims.fr/bu/" target="_blank">Bibliothèque Universitaire de Reims</a>
+
+            <p>Une fois arrivé sur la page il va falloir cliquer sur le lien  "BU numérique" qui se situe dans la barre de navigation de leur site</p>
+            <img src="images/bu-numérique.png" alt="BU numérique navigation">
+            <br>
+            <br>
+            <p>Ensuite, il va falloir scroller la page vers le bas jusqu'à trouver le lien suivant : </p>
+            <img src="images/lien-eni.png" alt="Lien ENI">
+
+            <div class="tips">
+                <div>💡</div>
+                <p>Il est possible de faire <span class="raccourcis">CTRL + F</span> et de rechercher <span class="hightlights">ENI</span>. Votre navigateur vous montrera les bonnes références, il n'y aura plus qu'à cliquer sur le bon lien</p>
+            </div>
+        </section>
+
+        <section id="recherche">
+            <h2>Rechercher un livre ou une revue</h2>
+            <img src="images/recherche-eni.png" alt="Recherche d'un livre">
+
+            <p>Une fois sur la page de l'ENI, il va falloir rechercher le livre ou la revue que vous souhaitez annoter. Pour cela, il suffit de taper le nom du livre ou de la revue dans la barre de recherche.</p>
+
+            <p>Quand vous avez trouvé le livre ou la revue de votre choix, il suffit de cliquer dessus pour accéder à la page de lecture.</p>
+        </section>
+
+        <section id="annotation">
+            <h2>Annoter un livre ou une revue</h2>
+            <img src="images/annotation-livre.png" alt="Annotation d'un livre">
+
+            <p>Une fois sur la page de lecture, il va falloir cliquer sur le bouton <span class="mot-imp">Notes</span> qui se situe à droite du texte de la revue</p>
+
+            <p>Une fois le bouton cliqué, une fenêtre s'ouvrira et vous pourrez commencer à annoter le livre ou la revue.</p>
+        
+            <div class="tips">
+                <div>💡</div>
+                <p>Il est possible de changer la couleur de vos annotations en cliquant sur le bouton <span class="mot-imp">Couleur</span> qui se situe en haut à droite de la fenêtre d'annotation</p>
+            </div>
+        </section>
+
+        <section id="consultation">
+            <h2>Consulter ses annotations</h2>
+            <p>Pour consulter vos annotations, rendez-vous dans la section "Mes annotations" de votre compte utilisateur.</p>
+        </section>
+
+        <section id="video" style="border: none;">
+            <h2>Annoter un livre : le tout en vidéo</h2>
+            <video controls>
+                <source src="video/annotation.mp4" type="video/mp4">
+                Votre navigateur ne supporte pas la vidéo.
+            </video>
+        </section>
+    </main>
+
+    <footer>
+        <p>Créé par Martin Vidal & Nicolas Desban</p>
+        <p>&copy;2025 Les tutos de NICO</p>
+    </footer>
+
+    <button id="back-to-top" title="Retour en haut">
+        <i class="las la-arrow-up"></i>
+    </button>
+    
+    <script src="main.js"></script>
+</body>
+</html>
