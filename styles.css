@@ -313,7 +313,6 @@ footer {
 
     .accessibility-tools {
         justify-content: flex-end;
-        background-color: #00BFFF;
     }
 
     .remove {
@@ -368,7 +367,6 @@ footer {
 }
 
 .accessibility-tools {
-    background-color: #00BFFF;
     display: flex;
     gap: 1rem;
     align-items: center;
